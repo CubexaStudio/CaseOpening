@@ -1,0 +1,47 @@
+##################################################################################################
+##                                  confirm-case-buy-menu.yml                                   ##
+##                             Customize the confirm-case-buy-menu                              ##
+## Get help here » https://cubexa.net/docs/caseopening/configurations/confirm-case-buy-menu.yml ##
+##################################################################################################
+# WE RECOMMEND THAT YOU FIRST READ THROUGH THE DOCUMENTATION OF THIS CONFIG AND THEN EDIT IT.
+
+title: "&eBuy {case_name}"
+size: 27
+glass-id: -1
+items:
+  - ==: menuitem
+    action: confirm
+    slots: [11]
+    material: LIME_DYE
+    amount: 1
+    glowing: false
+    name: "&aConfirm"
+    lore:
+      - "&7» Click to buy &eone {case_name} &7for &e{price_amount} {price_currency}"
+    head-texture-value: null
+    custom-model-data: null
+    required-permission: null
+  - ==: menuitem
+    action: decline
+    slots: [15]
+    material: RED_DYE
+    amount: 1
+    glowing: false
+    name: "&cDecline"
+    lore:
+      - "&7» Click if you &edon't &7want to buy this case"
+    head-texture-value: null
+    custom-model-data: null
+    required-permission: null
+  - ==: menuitem
+    action: null
+    slots: [13]
+    material: EMERALD
+    amount: 1
+    glowing: false
+    name: "&aGems"
+    lore:
+      - "&7» You have &e{gems_amount} {gems_currency}"
+    head-texture-value: null
+    custom-model-data: null
+    required-permission: null

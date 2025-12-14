@@ -1,0 +1,53 @@
+##############################################################################################
+##                                   case-preview-menu.yml                                  ##
+##                              Customize the case-preview-menu                             ##
+## Get help here » https://cubexa.net/docs/caseopening/configurations/case-preview-menu.yml ##
+##############################################################################################
+# WE RECOMMEND THAT YOU FIRST READ THROUGH THE DOCUMENTATION OF THIS CONFIG AND THEN EDIT IT.
+
+title: "{case_name} &7({current_page}/{max_page})"
+size: 54
+glass-id: 7
+block-slots: [45,46,47,48,49,50,51,52,53]
+reward-items:
+  unlimited-lore: []
+  limited-lore:
+    - "&7 "
+    - "&7» Es sind noch &e{available} &7von &e{max_available} &7verfügbar"
+items:
+  - ==: menuitem
+    action: previous-page
+    slots: [45]
+    material: PLAYER_HEAD
+    amount: 1
+    glowing: false
+    name: "&eVorherige Seite"
+    lore: []
+    head-texture-value: "ewogICJ0aW1lc3RhbXAiIDogMTYxMzkwOTY3MjQzOCwKICAicHJvZmlsZUlkIiA6ICJiN2ZkYmU2N2NkMDA0NjgzYjlmYTllM2UxNzczODI1NCIsCiAgInByb2ZpbGVOYW1lIiA6ICJDVUNGTDE0IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzYyZmZhOTg0MTVmZTVlMDE4MDE0NzIwNGI2MTg0YmQ3OWMxNjM2ODYyYjI2Nzc0MTM1YjM0NWFhNmYxNDU0NzkiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
+    custom-model-data: null
+    required-permission: null
+    only-appear-if-page-exists: true
+  - ==: menuitem
+    action: next-page
+    slots: [53]
+    material: PLAYER_HEAD
+    amount: 1
+    glowing: false
+    name: "&eNächste Seite"
+    lore: []
+    head-texture-value: "ewogICJ0aW1lc3RhbXAiIDogMTYxMzkwOTYxNDI1NiwKICAicHJvZmlsZUlkIiA6ICIzM2ViZDMyYmIzMzk0YWQ5YWM2NzBjOTZjNTQ5YmE3ZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJEYW5ub0JhbmFubm9YRCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS83MmY4ODMzNTE5NWQ5OTk0ZDcxMWI5MDBkZTI1MWM5ZTU5YmE1OTZmZTY0NDFkZjQwOWEwMjhmYWQyMzJiNWY2IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
+    custom-model-data: null
+    required-permission: null
+    only-appear-if-page-exists: true
+  - ==: menuitem
+    action: main-menu
+    slots: [49]
+    material: CHEST
+    amount: 1
+    glowing: false
+    name: "&eZurück zum Hauptmenü"
+    lore: []
+    head-texture-value: null
+    custom-model-data: null
+    required-permission: null
+    appear-in-direct-case-blocks: false

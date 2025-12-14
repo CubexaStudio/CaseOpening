@@ -1,0 +1,75 @@
+##############################################################################
+##                             bedrock-addon.yml                            ##
+##                   Activate and customize the bedrock addon               ##
+## Get help here » https://cubexa.net/docs/caseopening/addons/bedrock-addon ##
+##############################################################################
+# WE RECOMMEND THAT YOU FIRST READ THROUGH THE DOCUMENTATION OF THIS CONFIG AND THEN EDIT IT.
+
+enabled: true
+
+main-menu:
+  title: "CaseOpening"
+  buttons:
+    - ==: bedrockbutton
+      priority: 1
+      name: "Buy cases"
+      action: "case-buy-menu"
+      image:
+        enabled: false
+        type: file
+        value: "chest.png"
+    - ==: bedrockbutton
+      priority: 0
+      name: "View case contents"
+      action: "case-preview-menu"
+      image:
+        enabled: false
+        type: file
+        value: "chest.png"
+  case-images:
+    example-case-id:
+      type: file
+      value: "chest.png"
+
+case-preview-menu:
+  title: "CaseOpening » View contents"
+  buttons:
+    - ==: bedrockbutton
+      priority: 0
+      name: "Back to Main Menu"
+      action: "main-menu"
+      image:
+        enabled: false
+        type: file
+        value: "chest.png"
+  case-images:
+    example-case-id:
+      type: file
+      value: "chest.png"
+
+case-buy-menu:
+  title: "CaseOpening » Buy cases"
+  buttons:
+    - ==: bedrockbutton
+      priority: 0
+      name: "Back to Main Menu"
+      action: "main-menu"
+      image:
+        enabled: false
+        type: file
+        value: "chest.png"
+    #- ==: bedrockbutton
+    #  priority: 1
+    #  name: "1x Epic case"
+    #  action: buy-case:epic:1:1000
+    #  image:
+    #   enabled: false
+    #   type: file
+    #   value: chest.png
+    #  required-permission: null
+
+confirm-case-buy-menu:
+  title: "Buy {case_name}"
+  content: "Do you want to buy the {case_name} for {price_amount} {price_currency}?"
+  confirm-button-name: "Yes"
+  decline-button-name: "No"

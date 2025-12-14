@@ -1,0 +1,7 @@
+main: net.cubexa.caseopening.CaseOpeningPlugin
+name: CaseOpening
+version: 1.0.0
+api-version: '1.18'
+authors: ["Tommy"]
+website: https://cubexa.net
+softdepend: ["PlaceholderAPI", "Vault", "LuckPerms", "floodgate"]

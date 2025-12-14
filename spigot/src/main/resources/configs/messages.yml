@@ -1,0 +1,130 @@
+#####################################################################################
+##                                  messages.yml                                   ##
+##                               Change the messages                               ##
+## Get help here » https://cubexa.net/docs/caseopening/configurations/messages.yml ##
+#####################################################################################
+# WE RECOMMEND THAT YOU FIRST READ THROUGH THE DOCUMENTATION OF THIS CONFIG AND THEN EDIT IT.
+
+prefix: "&eCaseOpening &7» "
+no-permission: "&7You are not allowed to do this"
+no-player: "&cOnly players can execute this command"
+wrong-usage: "&7You are using this command wrongly"
+new-update-available: "&7You aren't using the newest version of the &eCaseOpening&7. Please download the newest version here: &e{link}"
+
+caseopening-command:
+  reloaded: "&7You have &ereloaded &7the plugin"
+  update-checker: "&7The plugin is &e{status}"
+  debug:
+    success: "&7The &edebug &7has been uploaded&8: &e{url}"
+    disabled: "&7The &edebug &7is &edisabled"
+  base64:
+    no-item-in-mainhand: "&7You do not have an &eitem &7in your main hand"
+    converted-into-base64: "&7This is the &eBase64 &7representation of your item&8: &e{base64}"
+  help: "&7You can get help by visiting our &edocumentation &7({documentation_url}) or by joining our &9Discord server ({discord_url})"
+
+case-command:
+  create:
+    success: "&7You have &ecreated &7a case with the ID &e{case_id}"
+    invalid-glowing-boolean: "&e{input} &7is not a valid boolean (true / false)"
+    already-case-with-id: "&7A case with the ID &e{case_id} &7already exists"
+    display-name-too-long: "&7The &edisplay name &7can be a maximum of &e128 characters &7long"
+    case-id-too-long: "&7The &ecase ID &7can be a maximum of &e16 characters &7long"
+    no-item-in-mainhand: "&7You do not have an &eitem &7in your main hand"
+    permission-message: "&7Type '&enone&7' in the chat if player don't need a specific permission to interact with this case, or type any &epermission &7in the chat that players need to interact with this case. You have &7&e30 seconds"
+    permission-too-long: "&7The &epermission &7can be a maximum of &e255 characters &7long"
+  delete:
+    success: "&7You have &edeleted &7the case with the ID &e{case_id}"
+    no-case-with-id: "&7There is &eno case &7with the ID &e{case_id}"
+  add-reward:
+    success: "&7You have added the &ereward &7to the case"
+    too-few-arguments: "&7You must specify at least &e{required_arguments} arguments"
+    invalid-reward-type: "&e{input} &7is not a valid reward type"
+    invalid-chance: "&e{input} &7is not a valid decimal number"
+    invalid-number: "&e{input} &7ist not a valid number"
+    invalid-boolean: "&e{input} &7is not a valid boolean (true / false)"
+    no-item-in-mainhand: "&7You do not have an &eitem &7in your main hand"
+    case-does-not-exist: "&7There is no &ecase &7with the ID &e{input}"
+    command-too-long: "&7The &ecommand &7can be a maximum of &e255 characters &7long"
+    permission-too-long: "&7The &epermission &7can be a maximum of &e255 characters &7long"
+    invalid-permission-duration: "&e{input} &7is not a valid duration"
+  remove-reward:
+    success: "&7You have removed the &ereward"
+    invalid-index: "&e{input} &7is not a valid index"
+    case-does-not-exist: "&7There is no &ecase &7with the ID &e{input}"
+    reward-does-not-exist: "&7There is no &ereward &7with the index &e{input}"
+  add-block:
+    success: "&7You have &eset &7this block as a case block"
+    invalid-boolean: "&e{input} &7is not a valid boolean (true / false)"
+    invalid-particle: "&e{input} &7is not a valid particle"
+    already-case-block: "&7This block is already a case block"
+    no-target-block: "&7You are not targeting a block"
+    type-message: "&7Type '&eall&7' in the chat if the case block should lead to all cases, or type any &ecase ID &7in the chat if you want the case block to lead to a specific case. You have &e30 seconds"
+  remove-block:
+    success: "&7You have &eremoved &7this block as a case block"
+    no-case-block: "&7This block is not a case block"
+    no-target-block: "&7You are not targeting a block"
+  give-cases:
+    success: "&7You gave &e{player} {amount} cases &7with the ID &e{case_id}"
+    invalid-amount: "&e{input} &7is not a valid amount"
+    player-never-online: "&e{player} &7has never been online"
+    would-reach-over-maximum: "&7No &ecases &7could be added because &e{player}&7's &ecases &7would exceed the maximum"
+  remove-cases:
+    success: "&7You removed &e{player} {amount} cases &7with the ID &e{case_id}"
+    invalid-amount: "&e{input} &7is not a valid amount"
+    player-never-online: "&e{player} &7has never been online"
+    would-drop-into-negative: "&7No &ecases &7could be removed because &e{player}&7's &ecases &7would drop below zero"
+  give-mobile:
+    success: "&7You gave &e{player} &7a mobile case block"
+    player-not-online: "&e{input} &7is not online"
+    player-has-not-enough-space: "&e{player} &7has no free slot in his inventory"
+
+gems-command:
+  see-gems: "&7You have &e{amount} {currency}"
+  set-gems:
+    success: "&7You have set &e{player}'s gems &7to &e{amount}"
+    invalid-amount: "&e{input} &7is not a valid amount"
+    player-never-online: "&e{player} &7has never been online"
+  add-gems:
+    success: "&7You have added &e{added_amount} {added_currency} &7to &e{player}&8: &7he now has &e{amount} {currency}"
+    invalid-amount: "&e{input} &7is not a valid amount"
+    player-never-online: "&e{player} &7has never been online"
+    would-reach-over-maximum: "&7No &egems &7could be added because &e{player}&7's &egems &7would exceed the maximum"
+  remove-gems:
+    success: "&7You have removed &e{removed_amount} {removed_currency} &7from &e{player}&8: &7he now has &e{amount} {currency}"
+    invalid-amount: "&e{input} &7is not a valid amount"
+    player-never-online: "&e{player} &7has never been online"
+    would-drop-into-negative: "&7No &egems &7could be removed because &e{player}&7's &egems &7would drop below zero"
+
+statistics-command:
+  see-statistics-of-player: |
+    
+    &e{player}'s statistics
+    &8------------------------------
+    &7» &e{gems_amount} {gems_currency}
+    &7» &e{cases_opened} {cases_unit} &7opened
+    &8------------------------------
+    &7» {cases_list{
+
+  see-statistics-of-server: "&7A total of &e{total_cases_opened} {cases_unit} &7has been opened on this &eserver"
+  player-was-never-online: "&e{player} &7has never been online"
+
+open-case:
+  broadcast-win-message: "&e{player} &7has won &f{name}"
+  private-win-message: "&7You have won &f{name}"
+  not-enough-space: "&7You need at least &e{needed_free_slots} free slots &7in your inventory"
+  no-rewards: "&7This case doesn't contain any rewards"
+  no-cases: "&7You don't have any &ecases &7of this type"
+  no-permission: "&7You aren't allowed to inceract with this &ecase"
+
+case-preview:
+  no-rewards: "&7This case doesn't contain any rewards"
+  no-previous-page: "&7There is no previous page"
+  no-next-page: "&7There is no next page"
+  no-permission: "&7You aren't allowed to interact with this &ecase"
+
+buy-cases:
+  success: "&7You have bought &e{amount} {case_name}"
+  not-enough-gems: "&7You don't have enough gems"
+
+# DO NOT CHANGE
+config-version: _1

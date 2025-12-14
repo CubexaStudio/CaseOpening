@@ -1,0 +1,130 @@
+#####################################################################################
+##                                  messages.yml                                   ##
+##                               Change the messages                               ##
+## Get help here » https://cubexa.net/docs/caseopening/configurations/messages.yml ##
+#####################################################################################
+# WE RECOMMEND THAT YOU FIRST READ THROUGH THE DOCUMENTATION OF THIS CONFIG AND THEN EDIT IT.
+
+prefix: "&eCaseOpening &7» "
+no-permission: "&7Du darfst das nicht tun"
+no-player: "&cNur Spieler können diesen Befehl ausführen"
+wrong-usage: "&7Du verwendest diesen Befehl falsch"
+new-update-available: "&7Du verwendest nicht die neueste Version von &eCaseOpening&7. Bitte lade sie hier herunter: &e{link}"
+
+caseopening-command:
+  reloaded: "&7Du hast das Plugin &eneugeladen"
+  update-checker: "&7Das Plugin ist &e{status}"
+  debug:
+    success: "&7Der &eDebug &7wurde hochgeladen&8: &e{url}"
+    disabled: "&7Der &eDebug &7ist &edeaktiviert"
+  base64:
+    no-item-in-mainhand: "&7Du hast kein &eItem &7in deiner Haupthand"
+    converted-into-base64: "&7Das ist der &eBase64&7-&eWert deines Items&8: &e{base64}"
+  help: "&7Hilfe erhältst du in unserer &eDokumentation &7(%documentation_url%) oder indem du unserem &9Discord-Server &7beitrittst (%discord_url%)"
+
+case-command:
+  create:
+    success: "&7Du hast eine Kiste mit der ID &e{case_id} &7erstellt"
+    invalid-glowing-boolean: "&e{input} &7ist kein gültiger Boolean-Wert (true / false)"
+    already-case-with-id: "&7Es existiert bereits eine Kiste mit der ID &e{case_id}"
+    display-name-too-long: "&7Der &eAnzeigename &7darf maximal &e128 Zeichen &7lang sein"
+    case-id-too-long: "&7Die &eKisten-ID &7darf maximal &e16 Zeichen &7lang sein"
+    no-item-in-mainhand: "&7Du hast kein &eItem &7in deiner Haupthand"
+    permission-message: "&7Schreibe '&enone&7' in den Chat, wenn keine spezielle Berechtigung nötig ist, oder gib eine &ePermission &7an. Du hast &e30 Sekunden Zeit"
+    permission-too-long: "&7Die &eBerechtigung &7darf maximal &e255 Zeichen &7lang sein"
+  delete:
+    success: "&7Du hast die Kiste mit der ID &e{case_id} &egelöscht"
+    no-case-with-id: "&7Es gibt keine Kiste mit der ID &e{case_id}"
+  add-reward:
+    success: "&7Du hast die &eBelohnung &7zur Kiste hinzugefügt"
+    too-few-arguments: "&7Du musst mindestens &e{required_arguments} Argumente &7angeben"
+    invalid-reward-type: "&e{input} &7ist kein gültiger Belohnungstyp"
+    invalid-chance: "&e{input} &7ist keine gültige Dezimalzahl"
+    invalid-number: "&e{input} &7ist keine gültige Nummer"
+    invalid-boolean: "&e{input} &7ist kein gültiger Boolean-Wert (true / false)"
+    no-item-in-mainhand: "&7Du hast kein &eItem &7in deiner Haupthand"
+    case-does-not-exist: "&7Es existiert keine &eKiste &7mit der ID &e{input}"
+    command-too-long: "&7Der &eBefehl &7darf maximal &e255 Zeichen &7lang sein"
+    permission-too-long: "&7Die &eBerechtigung &7darf maximal &e255 Zeichen &7lang sein"
+    invalid-permission-duration: "&e{input} &7ist keine gültige Dauer"
+  remove-reward:
+    success: "&7Du hast die &eBelohnung &7entfernt"
+    invalid-index: "&e{input} &7ist kein gültiger Index"
+    case-does-not-exist: "&7Es existiert keine &eKiste &7mit der ID &e{input}"
+    reward-does-not-exist: "&7Es existiert keine &eBelohnung &7mit dem Index &e{input}"
+  add-block:
+    success: "&7Du hast diesen Block als Kisten-Block &egesetzt"
+    invalid-boolean: "&e{input} &7ist kein gültiger Boolean-Wert (true / false)"
+    invalid-particle: "&e{input} &7ist kein gültiger Partikeleffekt"
+    already-case-block: "&7Dieser Block ist bereits ein Kisten-Block"
+    no-target-block: "&7Du zielst auf keinen Block"
+    type-message: "&7Schreibe '&eall&7' in den Chat, wenn der Kisten-Block zu allen Kisten führen soll, oder gib eine &eKisten-ID &7an. Du hast &e30 Sekunden"
+  remove-block:
+    success: "&7Du hast diesen Block als Kisten-Block &eentfernt"
+    no-case-block: "&7Dieser Block ist kein Kisten-Block"
+    no-target-block: "&7Du zielst auf keinen Block"
+  give-cases:
+    success: "&7Du hast &e{player} {amount} Kisten &7mit der ID &e{case_id} &egegeben"
+    invalid-amount: "&e{input} &7ist keine gültige Anzahl"
+    player-never-online: "&e{player} &7war noch nie online"
+    would-reach-over-maximum: "&7Es konnten keine &eKisten &7hinzugefügt werden, da &e{player}&7's &eKisten &7das Maximum überschreiten würden"
+  remove-cases:
+    success: "&7Du hast &e{player} {amount} Kisten &7mit der ID &e{case_id} &eentfernt"
+    invalid-amount: "&e{input} &7ist keine gültige Anzahl"
+    player-never-online: "&e{player} &7war noch nie online"
+    would-drop-into-negative: "&7Es konnten keine &eKisten &7entfernt werden, da &e{player}&7's &eKisten &7unter 0 fallen würden"
+  give-mobile:
+    success: "&7Du hast &e{player} &7einen mobilen Kisten-Block gegeben"
+    player-not-online: "&e{input} &7ist nicht online"
+    player-has-not-enough-space: "&e{player} &7hat keinen freien Slot im Inventar"
+
+gems-command:
+  see-gems: "&7Du hast &e{amount} {currency}"
+  set-gems:
+    success: "&7Du hast die Juwelen von &e{player} &7auf &e{amount} &7gesetzt"
+    invalid-amount: "&e{input} &7ist keine gültige Anzahl"
+    player-never-online: "&e{player} &7war noch nie online"
+  add-gems:
+    success: "&7Du hast &e{added_amount} {added_currency} &7zu &e{player} &ehinzugefügt&8: &7Er hat jetzt &e{amount} {currency}"
+    invalid-amount: "&e{input} &7ist keine gültige Anzahl"
+    player-never-online: "&e{player} &7war noch nie online"
+    would-reach-over-maximum: "&7Es konnten keine &eJuwelen &7hinzugefügt werden, da &e{player}&7's &eJuwelen &7das Maximum überschreiten würden"
+  remove-gems:
+    success: "&7Du hast &e{removed_amount} {removed_currency} &7von &e{player} &eentfernt&8: &7Er hat jetzt &e{amount} {currency}"
+    invalid-amount: "&e{input} &7ist keine gültige Anzahl"
+    player-never-online: "&e{player} &7war noch nie online"
+    would-drop-into-negative: "&7Es konnten keine &eJuwelen &7entfernt werden, da &e{player}&7's &eJuwelen &7unter 0 fallen würden"
+
+statistics-command:
+  see-statistics-of-player: |
+
+    &eStatistiken von {player}
+    &8------------------------------
+    &7» &e{gems_amount} {gems_currency}
+    &7» &e{cases_opened} {cases_unit} &7geöffnet
+    &8------------------------------
+    &7» {cases_list}
+
+  see-statistics-of-server: "&7Insgesamt wurden auf diesem &eServer &7bereits &e{total_cases_opened} {cases_unit} &7geöffnet"
+  player-was-never-online: "&e{player} &7war noch nie online"
+
+open-case:
+  broadcast-win-message: "&e{player} &7hat &f{name} &7gewonnen"
+  private-win-message: "&7Du hast &f{name} &7gewonnen"
+  not-enough-space: "&7Du benötigst mindestens &e{needed_free_slots} freie Slots &7im Inventar"
+  no-rewards: "&7Diese Kiste enthält keine Belohnungen"
+  no-cases: "&7Du besitzt keine &eKisten &7dieses Typs"
+  no-permission: "&7Du darfst mit dieser &eKiste &7nicht interagieren"
+
+case-preview:
+  no-rewards: "&7Diese Kiste enthält keine Belohnungen"
+  no-previous-page: "&7Es gibt keine vorherige Seite"
+  no-next-page: "&7Es gibt keine nächste Seite"
+  no-permission: "&7Du darfst mit dieser &eKiste &7nicht interagieren"
+
+buy-cases:
+  success: "&7Du hast &e{amount} {case_name} &7gekauft"
+  not-enough-gems: "&7Du hast nicht genug Juwelen"
+
+# DO NOT CHANGE
+config-version: _1

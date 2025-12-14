@@ -1,0 +1,34 @@
+##########################################################################################
+##                                   case-buy-menu.yml                                  ##
+##                              Customize the case-buy-menu                             ##
+## Get help here » https://cubexa.net/docs/caseopening/configurations/case-buy-menu.yml ##
+##########################################################################################
+# WE RECOMMEND THAT YOU FIRST READ THROUGH THE DOCUMENTATION OF THIS CONFIG AND THEN EDIT IT.
+
+title: "&eCaseOpening &7» &eBuy cases"
+size: 54
+glass-id: 7
+items:
+  - ==: menuitem
+    action: null
+    slots: [49]
+    material: EMERALD
+    amount: 1
+    glowing: false
+    name: "&aGems"
+    lore:
+      - "&7» You have &e{gems_amount} {gems_currency}"
+    head-texture-value: null
+    custom-model-data: null
+    required-permission: null
+  - ==: menuitem
+    action: main-menu
+    slots: [45]
+    material: PLAYER_HEAD
+    amount: 1
+    glowing: false
+    name: "&eBack to Main Menu"
+    lore: []
+    head-texture-value: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjc2MjMwYTBhYzUyYWYxMWU0YmM4NDAwOWM2ODkwYTQwMjk0NzJmMzk0N2I0ZjQ2NWI1YjU3MjI4ODFhYWNjNyJ9fX0="
+    custom-model-data: null
+    required-permission: null

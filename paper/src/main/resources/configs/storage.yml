@@ -1,0 +1,39 @@
+####################################################################################
+##                                   storage.yml                                  ##
+##                             Set up the storage method                          ##
+## Get help here » https://cubexa.net/docs/caseopening/configurations/storage.yml ##
+####################################################################################
+# WE RECOMMEND THAT YOU FIRST READ THROUGH THE DOCUMENTATION OF THIS CONFIG AND THEN EDIT IT.
+
+# Possible storage types: postgresql, mysql, sqlite, h2
+type: "sqlite"
+server-id: "Server123"
+max-connections: 3
+
+# These settings are working for PostgreSQL and MySQL
+external-database:
+  ip: "127.0.0.1"
+  port: 3306
+  database: "caseopening"
+  username: "caseopening"
+  password: "YOUR_PASSWORD"
+  use-ssl: false
+
+# Only change the username and password if you've manually created a user for the CaseOpening plugin
+h2:
+  username: "sa"
+  password: ""
+
+# Only activate the advanced settings if you know what you are doing
+advanced-settings:
+  enabled: false
+  min-idle: 1
+  idle-timeout: 600000
+  max-lifetime: 1800000
+  connection-timeout: 10000
+  connection-test-query: "SELECT 1"
+  validation-timeout: 3000
+  leak-detection-threshold: 0
+  cache-prepared-statements: true
+  prepared-statements-cache: 25
+  prepared-statements-cache-sql-limit: 2048

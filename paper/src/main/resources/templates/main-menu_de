@@ -1,0 +1,39 @@
+######################################################################################
+##                                  main-menu.yml                                   ##
+##                             Customize the main-menu                              ##
+## Get help here » https://cubexa.net/docs/caseopening/configurations/main-menu.yml ##
+######################################################################################
+# WE RECOMMEND THAT YOU FIRST READ THROUGH THE DOCUMENTATION OF THIS CONFIG AND THEN EDIT IT.
+
+title: "&eCaseOpening"
+size: 54
+glass-id: 7
+case-slots: [12,14,30,32]
+case-icon-items:
+  lore:
+    - "&7» Du hast &e{cases_amount} {cases_unit}"
+items:
+  - ==: menuitem
+    action: null
+    slots: [48]
+    material: EMERALD
+    amount: 1
+    glowing: false
+    name: "&aJuwelen"
+    lore:
+      - "&7» Du hast &e{gems_amount} {gems_currency}"
+    head-texture-value: null
+    custom-model-data: null
+    required-permission: null
+  - ==: menuitem
+    action: case-buy-menu
+    slots: [50]
+    material: CHEST
+    amount: 1
+    glowing: false
+    name: "&eKisten kaufen"
+    lore:
+      - "&7» Klicke, um &eKisten &7zu &ekaufen"
+    head-texture-value: null
+    custom-model-data: null
+    required-permission: null
