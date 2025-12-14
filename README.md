@@ -19,7 +19,7 @@ This project provides an advanced plugin for creating interactive case-opening e
 
 ## 📦 Installation
 
-1. Download the version matching your server type (Spigot or Paper) from [Hangar](https://hangar.papermc.io/Cubexa-Studio/CaseOpening)
+1. Download the version matching your server type (Spigot or Paper) from the [Releases Page](https://github.com/CubexaStudio/CaseOpening/releases)
 2. Drop the plugin `.jar` into your `/plugins/` directory
 3. Start or restart your server (DO NOT USE `/reload`)
 4. Configure the plugin via the generated config files
